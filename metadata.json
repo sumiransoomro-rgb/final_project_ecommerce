@@ -1,0 +1,8 @@
+
+{
+  "name": "Place Whole - Premium E-commerce Experience",
+  "description": "A high-performance, modern e-commerce application featuring a curated product catalog, advanced cart management, and an integrated AI shopping assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
